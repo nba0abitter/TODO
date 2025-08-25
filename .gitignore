@@ -1,0 +1,8 @@
+*.app
+rad.json
+.vscode
+.alcache
+.altemplates
+.codeAnalysis
+.altestrunner
+.snapshots

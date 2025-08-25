@@ -1,0 +1,1519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="TODO Management">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 948137644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - NamedType 1965912515" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category %1 cannot be deleted because it is used by existing tasks.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Category Code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - NamedType CategoryInUseErr</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 1090351696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Active - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 2827249175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Color</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Color - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 2827249175 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source> ,Blue,Green,Red,Yellow,Orange,Purple,Pink</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Color - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 2369664869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Created By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 1887216571 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created Date Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Created Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 948137644 - Field 3915705456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sort Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Category - Field Sort Order - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 3572418787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archive Completed Tasks After (Days)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Archive After Days - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 4156997483 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archive Completed Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Archive Completed Tasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 3776870084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Auto Assign Tasks to Creator</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Auto Assign Tasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 3093395474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Category Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Default Category Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 2608843751 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Due Date Formula</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Default Due Date Formula - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 2864062899 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Default Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 4109227977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enable Notifications</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Enable Notifications - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 753610176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Maximum Tasks Per User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Max Tasks Per User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 2539873669 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notification Days Before Due Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Notification Days Before - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3773584713 - Field 2469085236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Transaction Nos.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Setup - Field Transaction Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - NamedType 1774870444" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The due date is in the past. Do you want to continue?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - NamedType PastDueDateQst</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 1139063383 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actual Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Actual Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 392504525 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Assigned To</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Assigned To - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 3877927551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Category Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 710155858 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Completed By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 1686513760 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed Date Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Completed Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 2369664869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Created By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 1887216571 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created Date Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Created Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 1341710513 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Current Session Start</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Current Session Start - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 4085727052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Due Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Due Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 2999614507 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estimated Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Estimated Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 596019230 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modified By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Modified By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 860664316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modified Date Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Modified Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 4192085400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Priority Level - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 2265692604 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Progress %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Progress % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 4200442065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Remaining Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 2379948459 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Status Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 333348285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Task Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 3958072724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Task ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 1873336895 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task Title</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Task Title - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 3910066500 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Timer Running</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Timer Running - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1543931967 - Field 151189604 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Break Time (Minutes)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Task - Field Total Break Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Time Log</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Method 1311088271 - NamedType 1630320424" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1h %2min</source>
+          <note from="Developer" annotates="general" priority="2">%1 = hours, %2 = minutes</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Method GetDurationText - NamedType HoursMinutesLbl</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Method 1311088271 - NamedType 1479948027" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1h</source>
+          <note from="Developer" annotates="general" priority="2">%1 = hours</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Method GetDurationText - NamedType HoursLbl</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Method 1311088271 - NamedType 2370716705" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1min</source>
+          <note from="Developer" annotates="general" priority="2">%1 = minutes</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Method GetDurationText - NamedType MinutesLbl</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 2070807507 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Billable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Billable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 2357359610 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Break Time (Minutes)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Break Time (Minutes) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 2369664869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Created By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 1887216571 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created Date Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Created Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 1060222432 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration (Hours)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Duration (Hours) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 4240670190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field End Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 149522872 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Entry Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 2169532623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Start Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 3958072724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field Task ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3279724643 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table TODO Time Log - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 2777290492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType MarkCompletedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 2126739369" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reschedule</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType RescheduleTaskTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 3459422563" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" has been marked as completed.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType TaskCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 1098216320" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" has been created successfully.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType TaskCreatedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 125048639" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" is due on %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title, %2 = Due Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType TaskDueSoonMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 1722161394" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" was due on %2 and is now overdue.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title, %2 = Due Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType TaskOverdueMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 2443257678" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" has been rescheduled to %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title, %2 = New Due Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType TaskRescheduledMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3742030250 - NamedType 4040361316" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Notification Manager - NamedType ViewTaskTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2271102642 - NamedType 233678718" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to delete task "%1"?</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Task Title</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Manager - NamedType DeleteTaskQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 4213876330" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category %1 is not active.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Category Code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType CategoryInactiveErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 2316592330" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category %1 does not exist.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Category Code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType CategoryNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 3316533446" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Due date %1 is too early. Please select a date within the last year.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Due Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType DueDateTooEarlyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 1656212380" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task title cannot be empty.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType EmptyTitleErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 4044733491" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Progress %1 is invalid. Progress must be between 0 and 100.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Progress value</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType InvalidProgressErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 1179939226" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User %2 has reached the maximum number of tasks (%1). Complete or delete existing tasks before creating new ones.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Max tasks, %2 = User ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType TaskLimitExceededErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1263055245 - NamedType 4132532877" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task title must be at least 3 characters long.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit TODO Task Validator - NamedType TitleTooShortErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Categories</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - NamedType 3680355176" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 default categories have been created.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Number of categories</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - NamedType DefaultCategoriesCreatedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 1090351696 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the category is active and can be used.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Active - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique code for the category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 2827249175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the color associated with the category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Color - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 2369664869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Created By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 1887216571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the category was created.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Created Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 3915705456 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sort order for the category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control Sort Order - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 2002046514 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows how many tasks use this category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control UsageCount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Control 2002046514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Usage Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Control UsageCount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 816827108 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View all tasks that use this category.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action TasksUsingCategory - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 816827108 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tasks Using This Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action TasksUsingCategory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 660900355 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a set of default categories.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action CreateDefaultCategories - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 660900355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Default Categories</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action CreateDefaultCategories - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 3071198234 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show or hide inactive categories.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action ShowInactiveCat - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3146433250 - Action 3071198234 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Inactive</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Categories - Action ShowInactiveCat - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - NamedType 3618855876" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to reset all settings to their default values?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - NamedType ResetToDefaultsQst</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - NamedType 1815332299" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settings have been reset to default values.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - NamedType SettingsResetMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - NamedType 245655042" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Test notification has been sent.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - NamedType TestNotificationSentMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 3258842369 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archive Settings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Archiving - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 3572418787 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies after how many days completed tasks should be archived.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Archive After Days - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 4156997483 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether completed tasks should be automatically archived.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Archive Completed Tasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General Settings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 3776870084 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether new tasks should be automatically assigned to their creator.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Auto Assign Tasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 3093395474 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the default category for new tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Default Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2608843751 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the default due date formula for new tasks (e.g., +7D for 7 days from creation).</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Default Due Date Formula - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2864062899 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the default priority for new tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Default Priority - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 753610176 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the maximum number of active tasks per user (0 = no limit).</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Max Tasks Per User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2061428202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notification Settings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Notifications - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 4109227977 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether to enable task notifications.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Enable Notifications - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2539873669 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many days before the due date to send notifications.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Notification Days Before - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 1307270028 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number Series Settings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Numberseries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Control 2469085236 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number series to use for task IDs.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Control Transaction Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 113145658 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View and manage task categories.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action Categories - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 113145658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Categories</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action Categories - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 2437060273 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View all tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action TaskList - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 2437060273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action TaskList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 42654418 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reset all settings to their default values.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action ResetToDefaults - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 42654418 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reset to Defaults</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action ResetToDefaults - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 3159894612 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send a test notification to verify notification settings.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action TestNotifications - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3773584713 - Action 3159894612 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Test Notifications</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Setup - Action TestNotifications - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Task Activities</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 3491432388 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quick Actions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control QuickActions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Action 1481537827 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Action NewTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Action 1481537827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Action NewTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Action 1684519702 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View all your tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Action ViewAllTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Action 1684519702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View All Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Action ViewAllTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 2066189178 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control TaskOverview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 1717375629 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number of tasks completed this week.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control CompletedTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 1717375629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed This Week</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control CompletedTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 2277183952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number of tasks currently in progress.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control InProgressTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 2277183952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control InProgressTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 2243524054 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number of open tasks assigned to you.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control OpenTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 2243524054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control OpenTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 1349910328 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number of overdue tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control OverdueTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 386805890 - Control 1349910328 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Overdue</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Activities - Control OverdueTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Task Card</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 3946021143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Audit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 2369664869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Created By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 1887216571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task was created.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Created Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 392504525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who is responsible for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Assigned To - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 3877927551 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the category of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 4085727052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task should be completed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Due Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 4192085400 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the priority level of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Priority Level - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 2265692604 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the completion percentage of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Progress % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 2379948459 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the current status of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Status Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 333348285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a detailed description of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Task Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 3958072724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique identifier for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Task ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 1873336895 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Task Title - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 3062977382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Tracking</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control TimeTracking - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 1139063383 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the actual hours spent on this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Actual Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 2999614507 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the estimated hours for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Estimated Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Control 4200442065 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the remaining hours to complete this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Control Remaining Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 3241027303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Navigate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action NavigationGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 2437060273 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go back to the task list.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action TaskList - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 2437060273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action TaskList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4294515129 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View time entries for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action TimeEntries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4294515129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action TimeEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 2994586240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action ProcessGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4106049324 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark this task as completed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action MarkCompleted - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4106049324 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark as Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action MarkCompleted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4012382164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark this task as in progress.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action SetInProgress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 4012382164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action SetInProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4027395195 - Action 2700914831 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Tracking</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task Card - Action TimeTrackingGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - NamedType 465047193" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task "%1" has been duplicated. New task ID: %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Original Task Title, %2 = New Task ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - NamedType TaskDuplicatedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 392504525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who is assigned to the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Assigned To - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 3877927551 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the category of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 2369664869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Created By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 1887216571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task was created.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Created Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 4085727052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task is due.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Due Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 4192085400 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the priority level of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Priority Level - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 2265692604 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the completion progress of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Progress % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 2379948459 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the current status of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Status Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 3958072724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique identifier for the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Task ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Control 1873336895 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Control Task Title - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 2495166380 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action SetupGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 113145658 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View and manage task categories.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action Categories - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 113145658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Categories</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action Categories - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure TODO management settings.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action Setup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 258091325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action NewGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 338419278 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a copy of the selected task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action DuplicateTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 338419278 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duplicate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action DuplicateTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1481537827 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action NewTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1481537827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action NewTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 2994586240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action ProcessGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1191806008 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete the selected task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action DeleteTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 1191806008 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delete</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action DeleteTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 4106049324 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark the selected task as completed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action MarkCompleted - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 4106049324 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark as Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action MarkCompleted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 4012382164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark the selected task as in progress.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action SetInProgress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 4012382164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action SetInProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 282442350 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export task list to Excel.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action ExportTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - Action 282442350 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to Excel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - Action ExportTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 2287674265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View AllTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 1717375629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View CompletedTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 3628914702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>High Priority Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View HighPriorityTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 1397510540 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My In Progress Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View MyInProgressTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 4266961978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My Open Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View MyOpenTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 261691337 - View 1349910328 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Overdue Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Task List - View OverdueTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Task Card</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 3946021143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Audit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 2369664869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Created By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 1887216571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task was created.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Created Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 392504525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who is responsible for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Assigned To - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 3877927551 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the category of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Category Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 4085727052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the task should be completed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Due Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 4192085400 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the priority level of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Priority Level - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 2265692604 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the completion percentage of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Progress % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 2379948459 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the current status of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Status Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 333348285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a detailed description of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Task Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 3958072724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique identifier for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Task ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 1873336895 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title of the task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Task Title - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 3062977382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Tracking</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control TimeTracking - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 1139063383 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the actual hours spent on this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Actual Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 2999614507 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the estimated hours for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Estimated Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Control 4200442065 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the remaining hours to complete this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Control Remaining Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 3241027303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Navigate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action NavigationGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 2437060273 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go back to the task list.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action TaskList - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 2437060273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action TaskList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4294515129 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View time entries for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action TimeEntries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4294515129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action TimeEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 2994586240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action ProcessGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4106049324 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark this task as completed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action MarkCompleted - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4106049324 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark as Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action MarkCompleted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4012382164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark this task as in progress.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action SetInProgress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 4012382164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action SetInProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 2700914831 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Tracking</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action TimeTrackingGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 3282828161 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add 30 minutes to actual hours worked.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action Add30Minutes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 3282828161 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add 30 Min</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action Add30Minutes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 3715214903 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add one hour to actual hours worked.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action AddOneHour - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 3715214903 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add 1 Hour</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action AddOneHour - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 1583430614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log custom time worked on this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action LogCustomTime - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 247948334 - Action 1583430614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log Custom Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Tasks Card - Action LogCustomTime - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Log Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2070807507 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if this time is billable.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Billable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the work performed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the entry number.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 149522872 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of time entry.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Entry Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 3958072724 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the task ID.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Task ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 1873336895 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the title of the related task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Task Title - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 1873336895 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task Title</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Task Title - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user who logged the time.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 1815952693 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>System Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control SystemInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2369664869 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies who created the entry.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Created By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 1887216571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the entry was created.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Created Date Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 3200896193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Details</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control TimeDetails - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2357359610 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies break time in minutes.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Break Time (Minutes) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 1060222432 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the duration in hours.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Duration (Hours) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 4102902541 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the duration in a readable format.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Duration Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 4102902541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration (Formatted)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Duration Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 4240670190 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the time tracking ended.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control End Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Control 2169532623 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the time tracking started.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Control Start Time - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Action 4061289796 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View the related task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Action ViewTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 696330935 - Action 4061289796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Log Card - Action ViewTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 1581807083 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control TimeSummary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 1139063383 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actual hours spent on this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Actual Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 1139063383 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actual Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Actual Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 2999614507 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estimated hours for this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Estimated Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 2999614507 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estimated Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Estimated Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 1732297671 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Progress percentage based on time.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Progress Percentage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 1732297671 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Progress %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Progress Percentage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 4200442065 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining hours to complete this task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Remaining Hours - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 4200442065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Hours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Remaining Hours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 3941630349 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Current timer status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Timer Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3151639768 - Control 3941630349 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Timer Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page TODO Time Summary FactBox - Control Timer Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 2303888341 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Manage your tasks and todo items.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOManagement - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 2303888341 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>TODO Management</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOManagement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 4148474462 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>View and manage your assigned tasks.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action MyTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 4148474462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>My Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action MyTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1481537827 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Create a new task.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action NewTask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1481537827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>New Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action NewTask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1349910328 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>View overdue tasks that need attention.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action OverdueTasks - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1349910328 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Overdue Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action OverdueTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 3149270714 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Manage task categories.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOCategories - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 3149270714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Categories</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOCategories - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1465140993 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Configure TODO management settings.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOSetup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1428535920 - Action 1465140993 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>TODO Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TODO Business Manager RC - Action TODOSetup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1776440166 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1776440166 - EnumValue 536401205 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Critical</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Priority - EnumValue Critical - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1776440166 - EnumValue 3116416530 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>High</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Priority - EnumValue High - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1776440166 - EnumValue 3592530208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Low</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Priority - EnumValue Low - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1776440166 - EnumValue 221910773 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Normal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Priority - EnumValue Normal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1357228576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1357228576 - EnumValue 4069904181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancelled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Status - EnumValue Cancelled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1357228576 - EnumValue 3665605423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Status - EnumValue Completed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1357228576 - EnumValue 1090713286 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Status - EnumValue In Progress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1357228576 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Status - EnumValue Open - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Time Entry Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 450843905 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Break</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Break - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 632153598 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Documentation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Documentation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 1406650067 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Meeting</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Meeting - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 2573627115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Research</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Research - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 156978454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Review</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Review - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 367977827 - EnumValue 1844685107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Work</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum TODO Time Entry Type - EnumValue Work - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 3298235036 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Management - Edit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet TODO App - Edit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 438270699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Management - View</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet TODO App - View - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 4191739646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TODO Time Tracking</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet TODO Time Tracking - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
